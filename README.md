@@ -1,57 +1,74 @@
 
-<h1 align="center">Hi 👋, I'm Ali Sadra Rahimi</h1>
+<div align="center">
 
-<h3 align="center">Computer Engineering Student | Aspiring Software Developer</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=ALI%20SADRA%20RAHIMI&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student&descAlignY=58&descSize=18" width="100%" />
 
-<p align="center">
-  Passionate about programming, technology, and building real-world projects.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer+in+Progress;Frontend+Development+Enthusiast;Learning+JavaScript+%26+SQL;Building+My+Developer+Journey" />
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
+
+I'm **Ali Sadra Rahimi**, a Computer Engineering student passionate about software development and technology.
 
 - 🎓 Computer Engineering Student
-- 🌱 Currently learning software development
-- 💡 Interested in problem-solving and technology
-- 🚀 Working towards becoming a professional developer
-- 🤝 Open to learning and collaborating on interesting projects
-
-
-### 🛠️ Technical Skills
-
-**Programming Languages**
-- Python (Beginner)
-- JavaScript (Beginner)
-
-**Web Development**
-- HTML5
-- CSS3
-
-**Database**
-- SQL (Basic Knowledge)
-
-**Currently Learning**
-- Improving Python programming
-- JavaScript fundamentals
-- Database concepts
-- Git & GitHub
-
-
-### 🎯 2027 Goals
-
-- Build real-world programming projects
-- Improve my problem-solving skills
-- Learn Git and GitHub professionally
-- Contribute to open-source projects
-
-### 📫 Connect With Me
-
-- GitHub: [@AlisadraR18](https://github.com/AlisadraR18)
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/ali-rahimi-55545043a)
+- 🐍 Learning Python
+- 🌐 Exploring Web Development
+- 💡 Interested in problem-solving
+- 🚀 Building projects and improving every day
 
 ---
 
-<p align="center">
-  <i>Learning every day, building step by step. 🚀</i>
-</p>
+## 🧰 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
+
+</div>
+
+### 📚 Currently Learning
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,mysql&theme=dark" />
+
+</div>
+
+---
+
+## 🎯 2027 Goals
+
+- Build real-world projects
+- Improve Python and JavaScript skills
+- Learn SQL and database management
+- Master Git and GitHub
+- Contribute to open-source projects
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/AlisadraR18">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/ali-rahimi-55545043a">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=100&section=footer" width="100%" />
+
+**Learning. Building. Improving. 🚀**
+
+</div>
