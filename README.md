@@ -18,15 +18,6 @@ I'm **Ali Sadra Rahimi**, a Computer Engineering student passionate about softwa
 - 💡 Interested in problem-solving
 - 🚀 Building projects and improving every day
 
-## ♟️ Featured Project
-
-<div align="center">
-
-<a href="https://github.com/AlisadraR18/chess"><img src="assets/chess.png" width="500" alt="Chess game screenshot"></a>
-
-**[Chess Game](https://github.com/AlisadraR18/chess)** · A chess game built as a learning project
-
-</div>
 
 ## 🧰 Tech Stack
 
