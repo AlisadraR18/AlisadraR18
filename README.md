@@ -1,6 +1,7 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:150000,100:990000&height=300&section=header&text=ALI%20SADRA%20RAHIMI&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" alt="Ali Sadra Rahimi">
+<div align="center" style="line-height: 0;">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:150000,100:990000&height=160&section=header&text=ALI%20SADRA%20RAHIMI&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" alt="Ali Sadra Rahimi">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Learning+Python+and+Web+Development" alt="Computer Engineering Student, learning Python and web development">
 
